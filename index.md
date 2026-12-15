@@ -5,7 +5,7 @@ title: About
 
 ## Hello and welcome!
 
-<img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Olga Kepinska" style="float: right; width: 220px; margin: 0 0 15px 25px; border-radius: 8px;" />
+<img src="{{ '/assets/images/profile.jpeg' | relative_url }}" alt="Olga Kepinska" style="float: right; width: 220px; margin: 0 0 15px 25px; border-radius: 8px;" />
 
 I'm a linguist and a cognitive neuroscientist, working as a CNRS Researcher at [Laboratoire Parole et Langage](https://lpl-aix.fr) at [Aix-Marseille Université](https://univ-amu.fr) in Aix-en-Provence in the South of France.
 
