@@ -12,8 +12,8 @@ description: >-
   Olga Kepinska is a CNRS Researcher at Laboratoire Parole et Langage
   (Aix-Marseille Université), investigating individual differences in second
   language acquisition, multilingualism, and brain development.
-url: "https://olgakepinska.com"
-baseurl: "" # Leave empty when using a custom domain at the root
+url: "https://github.io"
+baseurl: "/okepinska/github.io " # Leave as "" if repo is username.github.io
 
 # ==============================================================================
 # Author & Academic Profile
