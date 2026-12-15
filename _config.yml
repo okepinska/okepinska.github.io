@@ -1,3 +1,73 @@
 theme: minima
 title: My Personal Site
 description: Welcome to my GitHub Pages site!
+
+
+# ==============================================================================
+# Site Settings
+# ==============================================================================
+title: "Olga Kepinska"
+tagline: "Linguist & Cognitive Neuroscientist"
+description: >-
+  Olga Kepinska is a CNRS Researcher at Laboratoire Parole et Langage
+  (Aix-Marseille Université), investigating individual differences in second
+  language acquisition, multilingualism, and brain development.
+url: "https://olgakepinska.com"
+baseurl: "" # Leave empty when using a custom domain at the root
+
+# ==============================================================================
+# Author & Academic Profile
+# ==============================================================================
+author:
+  name: "Olga Kepinska"
+  avatar: "/assets/images/profile.jpg" # Update with your photo path
+  bio: >-
+    CNRS Researcher at Laboratoire Parole et Langage, Aix-Marseille Université
+    in Aix-en-Provence, France. PI of the ERC Starting Grant project DiverseSounds.
+  location: "Aix-en-Provence, France"
+  affiliation: "Laboratoire Parole et Langage (UMR 7309), CNRS – Aix-Marseille Université"
+  email: "olga.kepinska@gmail.com"
+  orcid: "0000-0003-2964-1170"
+  google_scholar: "https://scholar.google.com/citations?user=hu2FbqwAAAAJ"
+  github: "" # Add your GitHub username
+
+# ==============================================================================
+# Navigation (Matches your current WordPress menu)
+# ==============================================================================
+navigation:
+  - title: "About"
+    url: "/"
+  - title: "CV"
+    url: "/cv/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "ERC DiverseSounds"
+    url: "/diverse-sounds/"
+  - title: "Contact"
+    url: "/contact/"
+
+# ==============================================================================
+# Build & Theme Settings
+# ==============================================================================
+markdown: kramdown
+permalink: /:title/ # Matches your current WordPress URL structure
+
+# Choose a GitHub Pages supported theme or remote academic theme:
+theme: minima
+# remote_theme: "mmistakes/minimal-mistakes@4.26.2" # Alternative clean layout
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# ==============================================================================
+# Exclude from build
+# ==============================================================================
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - README.md
