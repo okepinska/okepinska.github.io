@@ -16,20 +16,19 @@ url: "https://okepinska.github.io/"
 baseurl: "" # Leave as "" if repo is username.github.io
 
 # ==============================================================================
-# Author & Academic Profile
+# Author & Academic Profile (Minima-compatible)
 # ==============================================================================
-author:
-  name: "Olga Kepinska"
-  avatar: "/assets/images/profile.jpg" # Update with your photo path
-  bio: >-
-    CNRS Researcher at Laboratoire Parole et Langage, Aix-Marseille Université
-    in Aix-en-Provence, France. PI of the ERC Starting Grant project DiverseSounds.
+author: "Olga Kepinska"
+email: "olga.kepinska@gmail.com"
+github_username: "okepinska"
+
+# Custom academic metadata (for use in pages/templates without breaking footer)
+profile:
+  avatar: "/assets/images/profile.jpg"
   location: "Aix-en-Provence, France"
   affiliation: "Laboratoire Parole et Langage (UMR 7309), CNRS – Aix-Marseille Université"
-  email: "olga.kepinska@gmail.com"
   orcid: "0000-0003-2964-1170"
   google_scholar: "https://scholar.google.com/citations?user=hu2FbqwAAAAJ"
-  github: "" # Add your GitHub username
 
 # ==============================================================================
 # Navigation (Matches your current WordPress menu)
