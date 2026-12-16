@@ -60,8 +60,7 @@ permalink: /publications/
 <li><strong>Kepinska, O.</strong> &amp; Maron, A. (2006). Kognitywny wizerunek uniwersytetu. Na podstawie badania ankietowego wśród studentów UWr [Cognitive image of the University. Based on a students' survey at the University of Wrocław], <em>Kultura i Historia</em> (ISSN 1642-9826), nr 10/2006.</li>
 </ol>
 
----
-
-
-
-*Please note that the papers listed on this website are provided as downloadable files for the convenience of visitors. All files downloaded from this site are copyrighted and may not be shared, reproduced, modified, adapted, displayed, published, or sold, in whole or in part, without prior written permission. These files are for temporary, personal, non-commercial use only.*
+<div style="margin-top: 3em; color: #777777; font-size: 0.85em; line-height: 1.5;">
+  <hr style="margin-bottom: 1.5em;">
+  <p><em>Please note that the papers listed on this website are provided as downloadable files for the convenience of visitors. All files downloaded from this site are copyrighted and may not be shared, reproduced, modified, adapted, displayed, published, or sold, in whole or in part, without prior written permission. These files are for temporary, personal, non-commercial use only.</em></p>
+</div>
