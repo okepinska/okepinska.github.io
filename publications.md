@@ -62,4 +62,6 @@ permalink: /publications/
 
 ---
 
+
+
 *Please note that the papers listed on this website are provided as downloadable files for the convenience of visitors. All files downloaded from this site are copyrighted and may not be shared, reproduced, modified, adapted, displayed, published, or sold, in whole or in part, without prior written permission. These files are for temporary, personal, non-commercial use only.*
