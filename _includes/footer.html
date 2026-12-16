@@ -2,8 +2,6 @@
   <data class="u-url" href="{{ "/" | relative_url }}"></data>
 
   <div class="wrapper">
-    <h2 class="footer-heading">{{ site.title | escape }}</h2>
-
     <div class="footer-col-wrapper">
       <div class="footer-col footer-col-1">
         <ul class="contact-list">
@@ -35,7 +33,7 @@
         <ul class="social-media-list">
           {%- if site.profile.orcid -%}
             <li>
-              <a href="https://orcid.org/{{ site.profile.orcid | escape }}" target="_blank" rel="noopener">
+              <a href="https://orcid.org{{ site.profile.orcid | escape }}" target="_blank" rel="noopener">
                 <svg class="svg-icon" viewBox="0 0 16 16" width="16" height="16"><circle cx="8" cy="8" r="7.5" fill="#A6CE39"/><text x="8" y="11" font-size="8.5" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">iD</text></svg>
                 <span class="username">ORCID</span>
               </a>
@@ -50,10 +48,6 @@
             </li>
           {%- endif -%}
         </ul>
-      </div>
-
-      <div class="footer-col footer-col-3">
-        <p>{{- site.description | escape -}}</p>
       </div>
     </div>
   </div>
