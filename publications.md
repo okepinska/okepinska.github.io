@@ -24,7 +24,7 @@ permalink: /publications/
 ## Articles in peer-reviewed journals
 
 <ol reversed>
-<li><strong>Kepinska, O.</strong>, Bouhali, F., Degano, G., Berthele, R., Tanaka, H., Hoeft, F., Golestani, N. (2026). Intergenerational transmission of the structure of the auditory cortex and reading skills. <em>Developmental Cognitive Neuroscience</em>, 79, 101702. <a href="https://doi.org">DOI</a></li>
+<li><strong>Kepinska, O.</strong>, Bouhali, F., Degano, G., Berthele, R., Tanaka, H., Hoeft, F., Golestani, N. (2026). Intergenerational transmission of the structure of the auditory cortex and reading skills. <em>Developmental Cognitive Neuroscience</em>, 79, 101702. <a href="https://doi.org">DOI</a>| <a href="{{ '/assets/papers/Kepinska2026DCN.pdf' | relative_url }}">PDF</a></li>
 <li>Marks, R. A., Bouhali, F., Sun, X., Caballero, J. F., <strong>Kepinska, O.</strong>, Uchikoshi, Y., Beltz, A., Kovelman, I., &amp; Hoeft, F. (2026). Functional Connectivity Fingerprints of Emerging Reading Skill in the First Months of Schooling. <em>Developmental Science</em>, 29(2), e70142. <a href="https://doi.org">DOI</a></li>
 <li>Balboni, I., Rampinini, A., <strong>Kepinska, O.</strong>, Berthele, R., &amp; Golestani, N. (2025). Brain activation for language and its relationship to cognitive and linguistic measures. <em>Cerebral Cortex</em>, 35(8), bhaf231. <a href="https://doi.org">DOI</a> | <a href="{{ '/assets/papers/Balboni2025.pdf' | relative_url }}">PDF</a></li>
 <li><strong>Kepinska, O.</strong>, Dalboni da Rocha, J., Tuerk, C., Hervais-Adelman, A., Bouhali, F., Green, D.W., Price, C.J., &amp; Golestani, N. (2025). Auditory cortex anatomy reflects multilingual phonological experience. <em>eLife</em>, 12, RP90269. <a href="https://doi.org">DOI</a></li>
