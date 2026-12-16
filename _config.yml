@@ -1,4 +1,4 @@
-remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+theme: minima
 title: My Personal Site
 description: Welcome to my GitHub Pages site!
 
