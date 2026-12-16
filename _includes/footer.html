@@ -55,6 +55,14 @@
               </a>
             </li>
           {%- endif -%}
+          {%- if site.profile.linkedin -%}
+            <li>
+              <a href="{{ site.profile.linkedin | escape }}" target="_blank" rel="noopener">
+                <svg class="svg-icon" viewBox="0 0 16 16" width="16" height="16"><rect width="16" height="16" rx="2" fill="#0A66C2"/><path fill="#fff" d="M4.8 13.2H2.5V6.1h2.3v7.1zM3.65 5.1A1.35 1.35 0 113.65 2.4a1.35 1.35 0 010 2.7zM13.5 13.2h-2.3V9.6c0-.85-.02-1.95-1.18-1.95-1.19 0-1.37.93-1.37 1.89v3.66H6.35V6.1h2.2v.97h.03c.31-.58 1.06-1.19 2.18-1.19 2.33 0 2.74 1.53 2.74 3.53v3.79z"/></svg>
+                <span class="username">LinkedIn</span>
+              </a>
+            </li>
+          {%- endif -%}
         </ul>
       </div>
     </div>
