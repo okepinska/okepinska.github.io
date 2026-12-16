@@ -33,17 +33,9 @@
 
       <div class="footer-col footer-col-2">
         <ul class="social-media-list">
-          {%- if site.github_username -%}
-            <li>
-              <a href="https://github.com{{ site.github_username | escape }}" target="_blank" rel="noopener">
-                <svg class="svg-icon"><use xlink:href="{{ '/assets/minima-social-icons.svg#github' | relative_url }}"></use></svg>
-                <span class="username">GitHub</span>
-              </a>
-            </li>
-          {%- endif -%}
           {%- if site.profile.orcid -%}
             <li>
-              <a href="https://orcid.org{{ site.profile.orcid | escape }}" target="_blank" rel="noopener">
+              <a href="https://orcid.org/{{ site.profile.orcid | escape }}" target="_blank" rel="noopener">
                 <svg class="svg-icon" viewBox="0 0 16 16" width="16" height="16"><circle cx="8" cy="8" r="7.5" fill="#A6CE39"/><text x="8" y="11" font-size="8.5" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">iD</text></svg>
                 <span class="username">ORCID</span>
               </a>
