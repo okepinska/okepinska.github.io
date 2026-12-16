@@ -7,15 +7,19 @@
     <div class="footer-col-wrapper">
       <div class="footer-col footer-col-1">
         <ul class="contact-list">
-          <li class="p-name">{{ site.author | escape }}</li>
+          <li class="p-name"><strong>{{ site.author | escape }}</strong></li>
           {%- if site.profile.affiliation -%}
-            <li>{{ site.profile.affiliation | escape }}</li>
+            <li><i class="fas fa-university fa-fw" aria-hidden="true"></i> {{ site.profile.affiliation | escape }}</li>
           {%- endif -%}
           {%- if site.profile.location -%}
-            <li>{{ site.profile.location | escape }}</li>
+            <li><i class="fas fa-map-marker-alt fa-fw" aria-hidden="true"></i> {{ site.profile.location | escape }}</li>
           {%- endif -%}
           {%- if site.email -%}
-            <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+            <li>
+              <a class="u-email" href="mailto:{{ site.email }}">
+                <i class="fas fa-envelope fa-fw" aria-hidden="true"></i> {{ site.email }}
+              </a>
+            </li>
           {%- endif -%}
         </ul>
       </div>
@@ -25,21 +29,21 @@
           {%- if site.github_username -%}
             <li>
               <a href="https://github.com{{ site.github_username | escape }}" target="_blank" rel="noopener">
-                GitHub ({{ site.github_username | escape }})
+                <i class="fab fa-github fa-fw" aria-hidden="true"></i> GitHub
               </a>
             </li>
           {%- endif -%}
           {%- if site.profile.orcid -%}
             <li>
               <a href="https://orcid.org{{ site.profile.orcid | escape }}" target="_blank" rel="noopener">
-                ORCID ({{ site.profile.orcid | escape }})
+                <i class="ai ai-orcid ai-fw" aria-hidden="true"></i> ORCID
               </a>
             </li>
           {%- endif -%}
           {%- if site.profile.google_scholar -%}
             <li>
               <a href="{{ site.profile.google_scholar | escape }}" target="_blank" rel="noopener">
-                Google Scholar
+                <i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i> Google Scholar
               </a>
             </li>
           {%- endif -%}
