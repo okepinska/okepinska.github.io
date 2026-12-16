@@ -1,8 +1,3 @@
-theme: minima
-title: My Personal Site
-description: Welcome to my GitHub Pages site!
-
-
 # ==============================================================================
 # Site Settings
 # ==============================================================================
@@ -12,55 +7,38 @@ description: >-
   Olga Kepinska is a CNRS Researcher at Laboratoire Parole et Langage
   (Aix-Marseille Université), investigating individual differences in second
   language acquisition, multilingualism, and brain development.
-url: "https://okepinska.github.io/"
-baseurl: "" # Leave as "" if repo is username.github.io
+url: "https://github.io"
+baseurl: ""
 
 # ==============================================================================
 # Author & Academic Profile (Minima-compatible)
 # ==============================================================================
-author:
-  name: "Olga Kepinska"
-  avatar: "/assets/images/profile.jpg"
-  bio: "CNRS Researcher at Laboratoire Parole et Langage, Aix-Marseille Université"
+author: "Olga Kepinska"
+email: "olga.kepinska@gmail.com"
+github_username: "okepinska"
+
+profile:
   location: "Aix-en-Provence, France"
-  links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:olga.kepinska@gmail.com"
-    - label: "Google Scholar"
-      icon: "fas fa-fw fa-graduation-cap"
-      url: "https://google.com"
-    - label: "ORCID"
-      icon: "fab fa-fw fa-orcid"
-      url: "https://orcid.org"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com"
+  affiliation: "Laboratoire Parole et Langage (UMR 7309), CNRS – Aix-Marseille Université"
+  orcid: "0000-0003-2964-1170"
+  google_scholar: "https://google.com"
 
 # ==============================================================================
-# Navigation (Matches your current WordPress menu)
+# Navigation
 # ==============================================================================
-navigation:
-  - title: "About"
-    url: "/"
-  - title: "CV"
-    url: "/cv/"
-  - title: "Publications"
-    url: "/publications/"
-  - title: "ERC DiverseSounds"
-    url: "/diverse-sounds/"
-  - title: "Contact"
-    url: "/contact/"
+header_pages:
+  - index.md
+  - cv.md
+  - publications.md
+  - diverse-sounds.md
+  - contact.md
 
 # ==============================================================================
 # Build & Theme Settings
 # ==============================================================================
 markdown: kramdown
-permalink: /:title/ # Matches your current WordPress URL structure
-
-# Choose a GitHub Pages supported theme or remote academic theme:
+permalink: /:title/
 theme: minima
-# remote_theme: "mmistakes/minimal-mistakes@4.26.2" # Alternative clean layout
 
 plugins:
   - jekyll-feed
@@ -68,9 +46,6 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 
-# ==============================================================================
-# Exclude from build
-# ==============================================================================
 exclude:
   - Gemfile
   - Gemfile.lock
