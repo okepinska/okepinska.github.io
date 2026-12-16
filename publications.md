@@ -7,10 +7,9 @@ permalink: /publications/
 ## In preparation / Under review
 
 <ol reversed>
-<li>Balboni, I., <strong>Kepinska, O.</strong>, Rampinini, A., Berthele, R., &amp; Golestani, N. (submitted). Aptitude, not polyglotism, is associated with efficient activation in core language areas.</li>
+<li>Balboni, I., <strong>Kepinska, O.</strong>, Rampinini, A., Berthele, R., &amp; Golestani, N. (accepted). Aptitude, not polyglotism, is associated with efficient activation in core language areas.</li>
 <li><strong>Kepinska, O.</strong>, Altenmüller, E., Ávila, C., Bak, T. H., Balboni, I., Berthele, R., Beukes, K., Bittner, N., Boyd, L. A., Costumero, V., Cox, S., Cui, A.-X., Davydova, T., Gold, C. E., Gollan, T. H., Green, D. W., Hermiston, N., Ipser, J., James, C. E., … Golestani, N., ENIGMA-Language working group. (in preparation). Is knowing more languages linked to a younger brain? A multi-site investigation into the relationship between multilingualism and brain age.</li>
 <li>Rampinini, A., <strong>Kepinska, O.</strong>, Balboni, I., Farrés-Franch, M., Zatorre, R., &amp; Golestani, N. (under review). The sound of structure: fMRI reveals affective and cognitive mechanisms in coherent and disorganised music.</li>
-<li>Mohammed, A., Rampinini, A., Balboni, I., Berthele, R., Golestani, N. &amp; <strong>Kepinska, O.</strong> (under review). Multilingualism and Working Memory: The Role of Formal vs. Informal Language Learning.</li>
 <li>Balboni, I., <strong>Kepinska, O.</strong>, Berthele, R., Golestani, N. (under review). Dyslexia in Bilinguals: a PRISMA Systematic Review.</li>
 <li>Caballero, J.*, <strong>Kepinska, O.</strong>*, Vukovic, N., Voeten, C., Hoeft, F. (in preparation). Multilingualism and development of phonological skills in kindergartners. (*joint first authors)</li>
 </ol>
@@ -24,6 +23,7 @@ permalink: /publications/
 ## Articles in peer-reviewed journals
 
 <ol reversed>
+<li>Mohammed, A., Rampinini, A., Balboni, I., Berthele, R., Golestani, N., & <strong>Kepinska, O.</strong> (2027). Multilingualism and working memory: The role of formal vs. informal language learning. <em>Journal of Neurolinguistics</em>, 82, 101385. <a href="https://doi.org/10.1016/j.jneuroling.2026.101385">DOI</a> | <a href="{{ '/assets/papers/Mohammed2026.pdf' | relative_url }}">PDF</a></li> 
 <li><strong>Kepinska, O.</strong>, Bouhali, F., Degano, G., Berthele, R., Tanaka, H., Hoeft, F., Golestani, N. (2026). Intergenerational transmission of the structure of the auditory cortex and reading skills. <em>Developmental Cognitive Neuroscience</em>, 79, 101702. <a href="https://doi.org">DOI</a> | <a href="{{ '/assets/papers/Kepinska2026DCN.pdf' | relative_url }}">PDF</a></li>
 <li>Marks, R. A., Bouhali, F., Sun, X., Caballero, J. F., <strong>Kepinska, O.</strong>, Uchikoshi, Y., Beltz, A., Kovelman, I., &amp; Hoeft, F. (2026). Functional Connectivity Fingerprints of Emerging Reading Skill in the First Months of Schooling. <em>Developmental Science</em>, 29(2), e70142. <a href="https://doi.org">DOI</a> | <a href="{{ '/assets/papers/Marks2026.pdf' | relative_url }}">PDF</a></li>
 <li>Balboni, I., Rampinini, A., <strong>Kepinska, O.</strong>, Berthele, R., &amp; Golestani, N. (2025). Brain activation for language and its relationship to cognitive and linguistic measures. <em>Cerebral Cortex</em>, 35(8), bhaf231. <a href="https://doi.org">DOI</a> | <a href="{{ '/assets/papers/Balboni2025.pdf' | relative_url }}">PDF</a></li>
