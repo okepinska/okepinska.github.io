@@ -7,6 +7,7 @@ permalink: /publications/
 ## In preparation / Under review
 
 <ol reversed>
+<li> Franzolin, I., <strong>Kepinska, O.</strong>, Rampinini, A., Berthele, R., Golestani, N., & Balboni, I. (under review). Beyond bilingualism: Multilingual experience, interference control and regional grey matter volume. Neuroscience. <a href="https://doi.org/10.64898/2026.12.11.773201">preregistration</a> </li> 
 <li><strong>Kepinska O.</strong> (accepted) Rao’s quadratic entropy as a tool for describing multilingualism. In: Pavoine S, Rao ASRS, eds. Rao’s Entropy and Diversity Measures. <em>Handbook of Statistics.</em> Vol 56. Elsevier. <a href="{{ '/assets/papers/Kepinska2027.pdf' | relative_url }}">PDF</a></li> 
 <li>Balboni, I., <strong>Kepinska, O.</strong>, Rampinini, A., Berthele, R., &amp; Golestani, N. (accepted). Aptitude, not polyglotism, is associated with efficient activation in core language areas.</li>
 <li><strong>Kepinska, O.</strong>, Altenmüller, E., Ávila, C., Bak, T. H., Balboni, I., Berthele, R., Beukes, K., Bittner, N., Boyd, L. A., Costumero, V., Cox, S., Cui, A.-X., Davydova, T., Gold, C. E., Gollan, T. H., Green, D. W., Hermiston, N., Ipser, J., James, C. E., … Golestani, N., ENIGMA-Language working group. (in preparation). Is knowing more languages linked to a younger brain? A multi-site investigation into the relationship between multilingualism and brain age. <a href="https://osf.io/zyjbc/overview">preregistration</a> </li>
