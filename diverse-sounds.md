@@ -26,17 +26,16 @@ This research will advance our understanding of fetal and infant development and
 
 ## Team
 
-<div style="display: flex; flex-direction: row; align-items: flex-start; gap: 40px; margin: 25px 0;">
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 40px; margin: 25px 0;">
   <div style="text-align: center; width: 180px;">
-    <a href="{{ '/index/' | relative_url }}" style="display: block;">
-      <img src="{{ 'assets/images/IMG_0621 copy 2_square.jpg' | relative_url }}" alt="Olga Kepinska" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 10px auto; display: block;" />
+    <a href="{{ '/' | relative_url }}" style="display: block;">
+      <img src="{{ '/assets/images/IMG_0621 copy 2_square.jpg' | relative_url }}" alt="Olga Kepinska" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 10px auto; display: block;" />
     </a>
     <div style="line-height: 1.4;">
-      <strong><a href="{{ '/index/' | relative_url }}">Olga Kepinska</a></strong><br>
+      <strong><a href="{{ '/' | relative_url }}">Olga Kepinska</a></strong><br>
       <em>PI</em>
     </div>
   </div>
-<div style="display: flex; flex-direction: row; align-items: flex-start; gap: 40px; margin: 25px 0;">
   <div style="text-align: center; width: 180px;">
     <a href="{{ '/pierre-yves/' | relative_url }}" style="display: block;">
       <img src="{{ '/assets/images/pierre-yves_Id_picture_ERC.jpg' | relative_url }}" alt="Pierre-Yves Postic" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 10px auto; display: block;" />
@@ -55,7 +54,6 @@ This research will advance our understanding of fetal and infant development and
       <em>MA Student</em>
     </div>
   </div>
-</div>
 </div>
 
 ## Timeline
