@@ -24,6 +24,22 @@ We use state-of-the-art brain imaging techniques (both MRI and EEG) in monolingu
 
 This research will advance our understanding of fetal and infant development and therefore bears significant implications for theory building, language therapy, and public health policy.
 
+## Timeline
+
+* **1 October 2026:** [Anastasiia Matushchak]({{ '/anastasiia-matushchak/' | relative_url }}) is joining the project as an MA intern. Welcome, Anastasiia!
+* **17 July 2026:** [Pierre-Yves Postic]({{ '/pierre-yves/' | relative_url }}) will join the project as a postdoc in January 2027. Welcome on board!
+* **31 March 2026:** We're recruiting a postdoc!
+* **1 March 2026:** Project start
+* **19 December 2025:** Grant Agreement signed
+* **4 September 2025:** ERC Starting Grants 2025 official results
+* **15 July 2025:** Step 2 evaluation results
+* **26 May 2025:** Step 2 interview (online)
+* **28 February 2025:** Step 1 evaluation results
+* **15 October 2024:** Proposal re-submitted
+* **15 July 2024:** First submission rejected
+* **7 November 2023:** Proposal submitted
+
+
 ## Team
 
 <div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 40px; margin: 25px 0;">
@@ -56,20 +72,6 @@ This research will advance our understanding of fetal and infant development and
   </div>
 </div>
 
-## Timeline
-
-* **1 October 2026:** [Anastasiia Matushchak]({{ '/anastasiia-matushchak/' | relative_url }}) is joining the project as an MA intern. Welcome, Anastasiia!
-* **17 July 2026:** [Pierre-Yves Postic]({{ '/pierre-yves/' | relative_url }}) will join the project as a postdoc in January 2027. Welcome on board!
-* **31 March 2026:** We're recruiting a postdoc!
-* **1 March 2026:** Project start
-* **19 December 2025:** Grant Agreement signed
-* **4 September 2025:** ERC Starting Grants 2025 official results
-* **15 July 2025:** Step 2 evaluation results
-* **26 May 2025:** Step 2 interview (online)
-* **28 February 2025:** Step 1 evaluation results
-* **15 October 2024:** Proposal re-submitted
-* **15 July 2024:** First submission rejected
-* **7 November 2023:** Proposal submitted
 
 ## Output
 
