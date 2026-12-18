@@ -58,7 +58,8 @@ This research will advance our understanding of fetal and infant development and
 
 ## Timeline
 
-* **17 July 2026:** Pierre-Yves Postic will join the project as a postdoc in January 2027. Welcome on board!
+* **1 October 2026:** [Anastasiia Matushchak]({{ '/anastasiia-matushchak/' | relative_url }}) is joining the project as an MA intern. Welcome, Anastasiia!
+* **17 July 2026:** [Pierre-Yves Postic]({{ '/pierre-yves/' | relative_url }}) will join the project as a postdoc in January 2027. Welcome on board!
 * **31 March 2026:** We're recruiting a postdoc!
 * **1 March 2026:** Project start
 * **19 December 2025:** Grant Agreement signed
